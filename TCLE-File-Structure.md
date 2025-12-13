@@ -13,8 +13,8 @@
 |joy_color|float[4]|RGBA order|
 
 ***
-
-## .leaf  
+## Leaf
+### .leaf  
 |field|data type|info
 |---|---|---|
 |obj_type|string|SequinLeaf|
@@ -23,7 +23,7 @@
 |beat_cnt|uint|
 |time_sig|string|only relevant for the editor|
 
-## SequencerObject 
+### SequencerObject 
 |field|data type|info
 |---|---|---|
 |obj_name|string|
@@ -37,7 +37,7 @@
 |editor_data|var[]|only relevant for the editor|
 |enabled|bool|if false, this object should not be written into the level. Used for testing/previewing changes while working on the level.|
 
-## DataPoint
+### DataPoint
 |field|data type|info
 |---|---|---|
 |beat|int|
@@ -46,8 +46,8 @@
 |ease|string|
 
 ***
-
-## .lvl
+## Lvl
+### .lvl
 |field|data type|info
 |---|---|---|
 |obj_type|string|SequinLevel|
@@ -61,7 +61,7 @@
 |tutorial_type|string|
 |start_angle_fracs|float[3]|typically all `1`
 
-## LvlLeafObject
+### LvlLeafObject
 |field|data type|info
 |---|---|---|
 |beat_cnt|uint|
@@ -74,7 +74,7 @@
 |rot_z|float[3]|default `0,0,1`|
 |scale|float[3]|default `1,1,1`|
 
-## LvlLoopObject
+### LvlLoopObject
 |field|data type|info
 |---|---|---|
 |samp_name|string|
