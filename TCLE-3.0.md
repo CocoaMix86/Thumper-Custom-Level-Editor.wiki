@@ -30,3 +30,18 @@ You'll now be taken into the Workspace view for your project.
 <img width="1280" height="682" alt="image" src="https://github.com/user-attachments/assets/c2fe7d71-058f-414e-8291-f934af6b8c68" />
 
 How to utilize the editor and build your level will be explained in the sections below.
+
+# Important Knowledge
+## Understanding the File Hierarchy
+There are a few different files that make up a custom level, and it is important to know how they all related to each other. The file types are  
+- Leaf ![leaf](https://github.com/user-attachments/assets/ddd99306-c241-4e61-9be4-f67269f28511)  
+- Lvl ![lvl](https://github.com/user-attachments/assets/4f14992a-5faf-4a09-8e97-bf5f6d968159)  
+- Gate ![gate](https://github.com/user-attachments/assets/1466b7b0-4cde-44a9-83ba-6bb9075459ab)  
+- Master ![master](https://github.com/user-attachments/assets/c63a7dc4-d2c7-48cb-a884-1fa03fe1a315)  
+- Sample ![sample](https://github.com/user-attachments/assets/e6f20d2f-6af6-4f5a-9867-e6b49c706a0a)
+  
+- __**Leaf** files__ are the building blocks of everything. They contain all the data of where objects will spawn and how the track moves and bends. You can think of them as a "pattern" or a "bar" in music. They are typically short, which enables them to be reused if you want the same pattern to show up multiple times throughout a level.  
+- __**Lvl** files__ combine multiple leafs into a single sequence, and are typically used to denote 1 single sublevel. Lvl files are also where you can add tunnels, loop tracks, and do volume sequencing.  
+- __**Gate** files__ are boss levels. If you want to have a Crakhed fight in your level, you'd do that using a .gate. They take 4-5 lvls (Depending on the boss). Each lvl becomes 1 phase of the boss.  
+- __**Master** files__ are used to structure the entirety of the custom level. You add lvl and gate files here to setup your sublevels in order. The master is where you can skybox, as well as checkpoint and rest lvls.  
+- __**Sample** files__ hold all of the samples/music/audio your custom level may reference. If it doesn't exist in a samp file, your level cannot play that sound. You can also add custom sounds/external audio through the Sample Editor panel. Additionally, there are preset sample packs you can pick from when creating your custom level. Each one comes from a different main game level and works at different BPMs to sound correct.
