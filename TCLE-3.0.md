@@ -1,5 +1,5 @@
 # Installation
-No full release of 3.0 is out yet and available on Github. Alpha versions of 3.0 are available on the [Thumper Discord in the #mod-tool-releases channel](https://discord.gg/CJuUvRw5FB).
+No full release of 3.0 is out yet and available on Github. Alpha versions of 3.0 are available on the [Thumper Discord in the #mod-tool-releases channel](https://discord.gg/CJuUvRw5FB).  
 <img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/e78ff3a2-c989-440b-89de-576725400a8c" />
 
 1. Once you have the .zip, extract the full thing. You should end up with a folder that looks like this, with these exact files  
