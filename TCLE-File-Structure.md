@@ -79,3 +79,28 @@
 |---|---|---|
 |samp_name|string|
 |beats_per_loop|float|
+
+***
+
+## Gate
+### .gate
+|field|data type|info
+|---|---|---|
+|obj_type|string|SequinGate|
+|obj_name|string|
+|spn_name|string|
+|param_path|string|
+|pre_lvl_name|string|
+|post_lvl_name|string|
+|restart_lvl_name|string|
+|section_type|string|Changes how the boss sublevel displays in-game|
+|random_type|string|
+|boss_patterns|[BossPattern[]](#BossPattern)|
+
+### BossPattern
+|field|data type|info
+|---|---|---|
+|lvl_name|string|
+|sentry_type|string|
+|bucket_num|int|
+|node_name_hash|string|should be parsed to uint to be written. Does not begin with `0x`|
