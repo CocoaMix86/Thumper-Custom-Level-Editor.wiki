@@ -13,6 +13,31 @@
 |joy_color|float[4]|RGBA order|
 
 ***
+
+## Master
+### .master
+|field|data type|info
+|---|---|---|
+|obj_type|string|SequinMaster|
+|obj_name|string|
+|skybox_name|string|
+|intro_lvl_name|string|
+|groupings|[MasterLvlObject[]](#MasterLvlObject)|
+|isolate_tracks|bool|Used for testing WIP levels. Used in conjunction with the `isolate` field in `MasterLvlObject`
+|checkpoint_lvl_name|string|
+
+### MasterLvlObject
+|field|data type|info
+|---|---|---|
+|lvl_name|string|only `lvl_name` OR `gate_name` should be filled in. Never both.|
+|gate_name|string|
+|checkpoint|bool|
+|checkpoint_leader_lvl_name|string|
+|rest_lvl_name|string|
+|play_plus|bool|
+|isolate|bool|used for testing WIP levels. If `.master` `isolate_tracks` is true, then only build `MasterLvlObject` that have this field set to true.
+
+***
 ## Leaf
 ### .leaf  
 |field|data type|info
@@ -104,3 +129,61 @@
 |sentry_type|string|
 |bucket_num|int|
 |node_name_hash|string|should be parsed to uint to be written. Does not begin with `0x`|
+
+***
+
+## Sample
+### .samp
+|field|data type|info
+|---|---|---|
+|items|[SampleObject[]](#SampleObject)|
+
+### SampleObject
+|field|data type|info
+|---|---|---|
+|obj_type|string|Sample|
+|obj_name|string|
+|mode|string|
+|path|string|
+|volume|float|
+|pitch|float|
+|pan|float|
+|offset|int|
+|channel_group|string|
+
+***
+
+## Spawner
+### .spn
+|field|data type|info
+|---|---|---|
+|items|[SpawnerObject[]](#SpawnerObject)|
+
+### SpawnerObject
+|field|data type|info
+|---|---|---|
+|obj_type|string|EntitySpawner|
+|obj_name|string|
+|xfm_name|string|
+|constraint|string|
+|pos|float[3]|default `0,0,0`|
+|rot_x|float[3]|default `1,0,0`|
+|rot_y|float[3]|default `0,1,0`|
+|rot_z|float[3]|default `0,0,1`|
+|scale|float[3]|default `1,1,1`|
+|objlib_path|string|
+|bucket|string|
+
+***
+## XFM
+### .xfm
+|field|data type|info
+|---|---|---|
+|obj_type|string|Xfmer|
+|xfm_name|string|
+|constraint|string|
+|pos|float[3]|default `0,0,0`|
+|rot_x|float[3]|default `1,0,0`|
+|rot_y|float[3]|default `0,1,0`|
+|rot_z|float[3]|default `0,0,1`|
+|scale|float[3]|default `1,1,1`|
