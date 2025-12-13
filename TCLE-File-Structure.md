@@ -7,10 +7,10 @@
 |author|string|
 |bpm|float|
 |level_sections|string[]|Filled with `SECTION_LINEAR`, 1 per sublevel|
-|rails_color|float[4]|RGBA order|
-|rails_glow_color|float[4]|RGBA order|
-|path_color|float[4]|RGBA order|
-|joy_color|float[4]|RGBA order|
+|rails_color|float[4]|RGBA order. Clamped between 0 and 1|
+|rails_glow_color|float[4]|RGBA order. Clamped between 0 and 1|
+|path_color|float[4]|RGBA order. Clamped between 0 and 1|
+|joy_color|float[4]|RGBA order. Clamped between 0 and 1|
 
 ***
 
