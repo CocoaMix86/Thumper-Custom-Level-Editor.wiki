@@ -56,7 +56,7 @@
 |seq_objs|[SequencerObject[]](#SequencerObject)|
 |leaf_seq|[LvlLeafObject[]](#LvlLeafObject)|
 |loops|[LvlLoopObject[]](#LvlLoopObject)|
-|volume|float|ranges from 0 to 1|
+|volume|float|
 |input_allowed|bool|Is the player allowed control during this lvl|
 |tutorial_type|string|
 |start_angle_fracs|float[3]|typically all `1`
