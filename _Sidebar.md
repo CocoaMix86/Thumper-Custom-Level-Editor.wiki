@@ -3,6 +3,10 @@
     * [Installation](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/TCLE-3.0#installation)  
     * [First Time in the Editor](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/TCLE-3.0#first-time-in-tcle)  
     * [Important Knowledge](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/TCLE-3.0#important-knowledge)
+  - User Interface  
+    * [Basics and Navigation](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/UI-%E2%80%90-Basics-and-Navigation)
+  - Documentation
+    * [File Structure](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/TCLE-File-Structure)
 ***
 - [TCLE 2.2 (Legacy)](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/TCLE-2.2-(Legacy))  
   - all the documentation is on 1 page.
