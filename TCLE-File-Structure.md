@@ -52,7 +52,7 @@
 |field|data type|info
 |---|---|---|
 |obj_name|string|
-|param_path|string|The object will use `param_path` OR `param_path_hash`, never both.|
+|param_path|string|The object will have `param_path` OR `param_path_hash` in the JSON, never both.|
 |param_path_hash|string|it's a uint encoded as a string. Starts with `0x`
 |trait_type|string|
 |data_points|[DataPoint[]](#DataPoint)|
