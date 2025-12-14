@@ -2,7 +2,7 @@ Upon initially launching TCLE, the menu bar will have only `File` and `Help`
 <img width="452" height="159" alt="image" src="https://github.com/user-attachments/assets/c699a9f4-29ae-4acf-909a-ce9ed3b81b6a" />
 
 Once you open a project, more buttons will appear  
-<img width="538" height="98" alt="image" src="https://github.com/user-attachments/assets/ce27fb4d-c9be-4814-b778-9abf54463f18" />
+<img width="624" height="31" alt="image" src="https://github.com/user-attachments/assets/12dc0772-00d0-4a6e-b59d-694130280b01" />
 
 ## Menu Bar
 ### File
@@ -20,7 +20,7 @@ Open Recent Projects|A quick access menu to view a list of projects you have rec
 Template Files|Manage the .leaf templates the TCLE has access to.
 Clear Temp Files|Inside the directory where the TCLE .exe runs, you will see a `\temp\` folder. Whenever audio samples are played, they get unpacked and placed in the temp folder. This can take up space, and can be cleared at any time.
 Exit|yep
-Restart|closes and reopened TCLE automatically
+Restart|closes and reopens TCLE automatically
 
 ### Edit
 <img width="230" height="152" alt="image" src="https://github.com/user-attachments/assets/b40fa827-4982-4d92-a609-a8d0b7de0242" />
@@ -33,6 +33,13 @@ App Preferences|Opens a menu to customize TCLE, including colors and keybinds. [
 
 ### View
 <img width="474" height="186" alt="image" src="https://github.com/user-attachments/assets/37b1d557-1b20-4c56-87cc-5ae3321bd634" />
+
+|Button|Action|
+|---|---|
+|Leaf Editor Options|Visual options that affect the .leaf editor|
+|Project Explorer|Show/hide the Project Explorer pane|
+|Project Properties|Show/hide the Project Properties pane|
+|Fullscreen|fullscreen app mode. Covers the Windows taskbar at the bottom|
 
 ### Project
 <img width="341" height="264" alt="image" src="https://github.com/user-attachments/assets/86b0069c-beee-4c5c-88fb-9f73159a4a57" />
