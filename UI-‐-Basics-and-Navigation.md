@@ -44,6 +44,15 @@ App Preferences|Opens a menu to customize TCLE, including colors and keybinds. [
 ### Project
 <img width="341" height="264" alt="image" src="https://github.com/user-attachments/assets/86b0069c-beee-4c5c-88fb-9f73159a4a57" />
 
+|Button|Action|
+|---|---|
+|Add...|Adds a new file of that type to the project|
+|Add Existing Item|If you have a file in another project and would like to clone it over to this one, you can do so with this button.|
+|Regenerate Default Files|Fixes the `default.spn` and `default.xfm` files in case they get deleted or changed.|
+|Add Sample Pack|Each level in Thumper has a set of samples/audio loops specific to it that work at a specific BPM. Available in this menu is a pack per level, and then 4 more for other non-BPM specific sounds like drones and dissonance.|
+|Get All Sample Runtimes|Calculates all beat counts and runtimes of every sample in each .samp file in the project.|
+|Export Project for Public Release|*will explain later*|
+
 ### Window
 <img width="301" height="235" alt="image" src="https://github.com/user-attachments/assets/c586ace0-56da-47fe-b4fe-a8dd0b62a557" />
 
