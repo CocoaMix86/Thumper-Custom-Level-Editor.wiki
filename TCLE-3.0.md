@@ -29,7 +29,7 @@ Once you have the information filled out, click **Create** at the bottom.
 You'll now be taken into the Workspace view for your project.  
 <img width="1280" height="682" alt="image" src="https://github.com/user-attachments/assets/c2fe7d71-058f-414e-8291-f934af6b8c68" />
 
-How to utilize the editor and build your level will be explained in the sections below.
+How to utilize the editor and build your level is explained [in this pages (insert link here)]()
 
 # Important Knowledge
 ### Understanding the File Hierarchy
