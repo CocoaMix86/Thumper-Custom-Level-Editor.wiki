@@ -56,5 +56,26 @@ App Preferences|Opens a menu to customize TCLE, including colors and keybinds. [
 ### Window
 <img width="301" height="235" alt="image" src="https://github.com/user-attachments/assets/c586ace0-56da-47fe-b4fe-a8dd0b62a557" />
 
+|Button|Action|
+|---|---|
+|Close Tab|Closes the current active tab in the workspace.|
+|Close All Tabs in Workspace|Exactly what it says.|
+|Close Other Tabs in Workspace|Closes all tabs EXCEPT the current active tab in the workspace.|
+|Close Others of Same File Type|Closes all other currently open files that match the same file type (.leaf, .lvl, etc)
+|Float Tab|Un-docks the active tab from the workspace, making it into its own window that can be dragged around and resized.|
+|Float All Tabs|yep|
+|Dock Tab|Re-docks a float tab back into the workspace it came from.|
+|Close All Workspaces|Closes all workspaces.|
+|Add New Workspace|Adds a new workspace tab to the existing list, auto incrementing it by 1.|
+
 ### Help
 <img width="398" height="184" alt="image" src="https://github.com/user-attachments/assets/eb15db30-5577-459d-ab85-5a3f5f32948b" />
+
+|Button|Action|
+|---|---|
+|Documentation|Links to some online documents helpfully compiled by community members.|
+|Change Game Directory|Some functions (namely the sample playback) requires TCLE to know where you have Thumper installed. If you ever move where Thumper is installed, this option is here to point TCLE back to it.|
+|About|Regular Windows .exe about info and credits.|
+|Discord Server|Discord invite link for the Thumper server.|
+|Github|Links to this github|
+|Donate & Tip|If you like what I do, I have a ko-fi setup to accept $$|
