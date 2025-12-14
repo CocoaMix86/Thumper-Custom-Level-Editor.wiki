@@ -5,6 +5,7 @@
     * [Important Knowledge](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/TCLE-3.0#important-knowledge)
   - User Interface  
     * [Basics and Navigation](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/UI-%E2%80%90-Basics-and-Navigation)
+    * [Sample Layout](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/UI-%E2%80%90-Sample-Layout)
   - Documentation
     * [JSON File Structure](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/TCLE-File-Structure)
 ***
