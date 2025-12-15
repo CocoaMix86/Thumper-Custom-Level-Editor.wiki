@@ -29,7 +29,7 @@ Restart|closes and reopens TCLE automatically
 |---|---|
 Undo|Exactly what it says
 Cut, Copy, Paste|Only available when editing a .leaf|
-App Preferences|Opens a menu to customize TCLE, including colors and keybinds. [See more here](e)|
+App Preferences|Opens a menu to customize TCLE, including colors and keybinds. [See more here](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/App-Preferences)|
 
 ### View
 <img width="474" height="186" alt="image" src="https://github.com/user-attachments/assets/37b1d557-1b20-4c56-87cc-5ae3321bd634" />
