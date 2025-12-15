@@ -1,6 +1,10 @@
 TCLE 3.0 has various options available to customize the look and accessibility. You can access App Preferences in the `Edit` menu.  
-<img width="260" height="150" alt="image" src="https://github.com/user-attachments/assets/cd29c07e-868c-4861-bf7d-8d5ed9f9e795" />  
-<img width="369" height="470" alt="image" src="https://github.com/user-attachments/assets/69f4e2f3-09d7-4fbe-a892-6d28cb0dbfcc" />
+<img width="260" height="150" alt="image" src="https://github.com/user-attachments/assets/cd29c07e-868c-4861-bf7d-8d5ed9f9e795" />
+<img width="369" height="470" alt="image" src="https://github.com/user-attachments/assets/69f4e2f3-09d7-4fbe-a892-6d28cb0dbfcc" />  
+[UI Theme](#UI Theme)  
+[Sequencer Colors](#Sequencer Colors)  
+[Audio](#Audio)  
+[Key Binds](#Key Binds)
 
 ## UI Theme  
 Each option here controls a different color of the various editors and UI. If you want a very colorful Lvl Editor, you can do so  
@@ -23,6 +27,6 @@ After you `apply changes`, the color will be applied to new instances of that ob
 Mute/unmute the sound effects the app uses  
 <img width="369" height="402" alt="image" src="https://github.com/user-attachments/assets/b7b495b1-c87e-4886-9e83-c3c020d20440" />
 
-## Keybinds  
+## Key Binds  
 Most actions in TCLE are tied to keybinds and can be customized to your liking!
 <img width="369" height="496" alt="image" src="https://github.com/user-attachments/assets/ec40f990-5fa9-4a77-8aa5-97c63ebf1219" />
