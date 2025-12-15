@@ -1,10 +1,10 @@
 TCLE 3.0 has various options available to customize the look and accessibility. You can access App Preferences in the `Edit` menu.  
 <img width="260" height="150" alt="image" src="https://github.com/user-attachments/assets/cd29c07e-868c-4861-bf7d-8d5ed9f9e795" />
 <img width="369" height="470" alt="image" src="https://github.com/user-attachments/assets/69f4e2f3-09d7-4fbe-a892-6d28cb0dbfcc" />  
-[UI Theme](#UI Theme)  
-[Sequencer Colors](#Sequencer Colors)  
+[UI Theme](#UITheme)  
+[Sequencer Colors](#SequencerColors)  
 [Audio](#Audio)  
-[Key Binds](#Key Binds)
+[Key Binds](#KeyBinds)
 
 ## UI Theme  
 Each option here controls a different color of the various editors and UI. If you want a very colorful Lvl Editor, you can do so  
