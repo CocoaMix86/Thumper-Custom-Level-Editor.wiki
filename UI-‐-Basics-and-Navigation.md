@@ -1,7 +1,7 @@
 Upon initially launching TCLE, the menu bar will have only `File` and `Help`  
 <img width="452" height="159" alt="image" src="https://github.com/user-attachments/assets/c699a9f4-29ae-4acf-909a-ce9ed3b81b6a" />
 
-Once you open a project, more buttons will appear  
+Once you create a new project or open an existing project, more buttons will appear  
 <img width="624" height="31" alt="image" src="https://github.com/user-attachments/assets/12dc0772-00d0-4a6e-b59d-694130280b01" />
 
 ## Menu Bar
