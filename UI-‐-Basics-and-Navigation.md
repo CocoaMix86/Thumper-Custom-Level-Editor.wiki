@@ -79,3 +79,21 @@ App Preferences|Opens a menu to customize TCLE, including colors and keybinds. [
 |Discord Server|Discord invite link for the Thumper server.|
 |Github|Links to this github|
 |Donate & Tip|If you like what I do, I have a ko-fi setup to accept $$|
+
+### Project Name  
+<img width="159" height="33" alt="image" src="https://github.com/user-attachments/assets/3179e585-e8b7-41d7-b568-2fc88f078a3b" />
+
+Clicking this shows the Project Properties in the [Properties Panel](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/UI-%E2%80%90-Properties-Panel)
+
+### Stop Audio  
+<img width="150" height="34" alt="image" src="https://github.com/user-attachments/assets/1142dbf8-54e3-49e7-88ae-e7222192870b" />
+
+In case something goes catastrophic in audio playback, or it's just not working, you can use this button to reset the entire audio engine.
+
+### Volume Mixer  
+<img width="102" height="31" alt="image" src="https://github.com/user-attachments/assets/af0169c9-5abb-46d5-833a-806add190e43" />
+
+Opens the volume mixer  
+<img width="1018" height="242" alt="image" src="https://github.com/user-attachments/assets/8c7c79ef-6c80-46c7-a56a-a4b11e4db57f" />  
+This is used to adjust individual volume levels of specific objects for playback in TCLE (does not affect your level in-game).  
+Clicking the slider will play the appropriate sound effect at that volume level.
