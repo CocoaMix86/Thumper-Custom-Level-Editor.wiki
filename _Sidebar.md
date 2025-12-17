@@ -12,6 +12,7 @@
     * [Properties Panel](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/UI-%E2%80%90-Properties-Panel)
   - Documentation
     * [JSON File Structure](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/TCLE-File-Structure)
+    * [1.0.0 WIP Spec](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/TCLE-Spec-WIP)
 ***
 - [TCLE 2.2 (Legacy)](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor/wiki/TCLE-2.2-(Legacy))  
   - all the documentation is on 1 page.
