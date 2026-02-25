@@ -10,7 +10,7 @@ No full release of 3.0 is out yet and available on Github. Alpha/beta versions o
 
 # First Time In TCLE  
 Upon opening Thumper Custom Level Editor (TCLE), you'll be greeted with this screen  
-<img width="1278" height="681" alt="image" src="https://github.com/user-attachments/assets/d2a688ec-ad1d-4e9d-87c6-b5efadb76f6a" />  
+<img width="1259" height="881" alt="image" src="https://github.com/user-attachments/assets/4c1886a4-5447-4a90-9f50-f1ce41593360" />
 
 Any project you would have recently worked on would appear in the Recent Levels list.  
 ### To get started with creating your first custom level  
